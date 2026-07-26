@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#F8F9FA"
+    android:padding="32dp">
+
+    <!-- Ícono decorativo (utiliza uno genérico del sistema Android) -->
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@android:drawable/ic_btn_speak_now"
+        android:layout_marginBottom="16dp"
+        app:tint="#3F51B5"
+        android:contentDescription="Ícono de micrófono" />
+
+    <!-- TextView del Título -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Grabadora de Audio"
+        android:textColor="#212529"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="48dp" />
+
+    <!-- Botón Iniciar Grabación (Estilo Material con bordes redondeados) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnIniciarGrabacion"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="Iniciar Grabación"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:cornerRadius="16dp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- TextView del Estado Actual -->
+    <TextView
+        android:id="@+id/tvEstado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Esperando permiso..."
+        android:textColor="#6C757D"
+        android:textSize="16sp"
+        android:textStyle="italic" />
+
+</LinearLayout>
